@@ -1,0 +1,12 @@
+PROVIDER=ticketmaster
+TICKETMASTER_API_KEY=your_ticketmaster_api_key_here
+# Optional: SeatGeek enrichment (keeps Ticketmaster as metadata source)
+# Set to 'true' to enrich Ticketmaster events with SeatGeek listing counts/prices
+ENRICH_WITH_SEATGEEK=false
+# Provide SeatGeek credentials if enrichment is enabled
+SEATGEEK_CLIENT_ID=
+SEATGEEK_CLIENT_SECRET=
+DEFAULT_VENUE_NAME=Red Rocks Amphitheatre
+DEFAULT_START_DATE=2024-01-01
+DEFAULT_END_DATE=2025-12-31
+
